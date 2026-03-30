@@ -1,15 +1,21 @@
-﻿/*
+/*
  * Course: CST8002_030 – Programming Language Research
  * Professor: Stanley Pieda
- * Due Date: February 1, 2026
+ * Due Date: March 2026
  * Author: Nikita Sakunov
  *
  * Description:
  * Presentation layer of the application. Provides a console-based
  * user interface for interacting with fish visit records.
  *
+ * PP03 Addition:
+ * Menu option 7 allows the user to sort the in-memory collection
+ * by a chosen column (Visit Date, Site ID, Species, or Count)
+ * in ascending or descending order.
+ *
  * References:
  * [1] Microsoft, "File.ReadAllLines Method", https://learn.microsoft.com
+ * [2] Microsoft, "Enumerable.OrderBy Method", https://learn.microsoft.com
  */
 
 using System;
@@ -20,40 +26,30 @@ namespace PracticalProject1
 {
     /// <summary>
     /// Entry point of the application.
-    /// 
+    ///
     /// Handles all user interaction and menu navigation.
     /// Communicates with the Business Layer to perform
-    /// CRUD operations and file persistence.
+    /// CRUD operations, file persistence, and sorting.
     /// </summary>
     class Program
     {
         /// <summary>
         /// Main method of the application.
-        /// 
+        ///
         /// Displays the menu system and processes user input
         /// to perform actions such as loading, displaying,
-        /// adding, editing, deleting, and saving records.
+        /// adding, editing, deleting, saving, and sorting records.
         /// </summary>
         static void Main()
         {
             Console.WriteLine("Program by Nikita Sakunov");
 
-            /// <summary>
-            /// Service object that manages business logic
-            /// and in-memory record storage.
-            /// </summary>
             FishVisitService service = new FishVisitService();
 
-            /// <summary>
-            /// File path to the dataset CSV file.
-            /// </summary>
             string path = "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\fishData.csv";
 
             try
             {
-                /// <summary>
-                /// Loads dataset from disk into memory.
-                /// </summary>
                 service.Load(path);
             }
             catch (Exception ex)
@@ -61,9 +57,6 @@ namespace PracticalProject1
                 Console.WriteLine($"Error loading file: {ex.Message}");
             }
 
-            /// <summary>
-            /// Controls program loop execution.
-            /// </summary>
             bool running = true;
 
             while (running)
@@ -75,6 +68,7 @@ namespace PracticalProject1
                 Console.WriteLine("4. Delete Record");
                 Console.WriteLine("5. Reload Data");
                 Console.WriteLine("6. Save Data");
+                Console.WriteLine("7. Sort Records");
                 Console.WriteLine("0. Exit");
 
                 Console.Write("Choose option: ");
@@ -147,6 +141,40 @@ namespace PracticalProject1
                         /// Saves in-memory records to disk using a GUID filename.
                         /// </summary>
                         service.Save();
+                        break;
+
+                    case "7":
+                        /// <summary>
+                        /// Prompts the user to choose a sort column and direction,
+                        /// then sorts the in-memory list using LINQ OrderBy.
+                        /// </summary>
+                        Console.WriteLine("\n--- SORT RECORDS ---");
+                        Console.WriteLine("Sort by:");
+                        Console.WriteLine("1. Visit Date");
+                        Console.WriteLine("2. Site ID");
+                        Console.WriteLine("3. Species");
+                        Console.WriteLine("4. Count");
+                        Console.Write("Choose column: ");
+                        string colChoice = Console.ReadLine();
+
+                        string column = colChoice switch
+                        {
+                            "1" => "visitdate",
+                            "2" => "siteid",
+                            "3" => "species",
+                            "4" => "count",
+                            _   => "visitdate"
+                        };
+
+                        Console.WriteLine("Direction:");
+                        Console.WriteLine("1. Ascending");
+                        Console.WriteLine("2. Descending");
+                        Console.Write("Choose direction: ");
+                        string dirChoice = Console.ReadLine();
+                        bool descending = dirChoice == "2";
+
+                        service.Sort(column, descending);
+                        Console.WriteLine($"Records sorted by {column} ({(descending ? "descending" : "ascending")}).");
                         break;
 
                     case "0":

@@ -1,4 +1,4 @@
-﻿/*
+/*
  * Course: CST8002_030 – Programming Language Research
  * Professor: Stanley Pieda
  * Due Date: February 22, 2026
@@ -21,7 +21,7 @@ namespace PracticalProject1.Persistence
 {
     /// <summary>
     /// Handles file input and output operations for FishVisitRecord data.
-    /// 
+    ///
     /// Responsible for loading records from a CSV dataset
     /// and saving in-memory records to a new CSV file.
     /// </summary>

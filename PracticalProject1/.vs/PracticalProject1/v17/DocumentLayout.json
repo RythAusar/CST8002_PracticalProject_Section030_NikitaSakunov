@@ -1,17 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\",
+  "WorkspaceRootPath": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{709EECC5-830D-40E5-81C1-3F41984C9F12}|PracticalProject1.Tests\\PracticalProject1.Tests.csproj|c:\\users\\high_\\source\\repos\\practicalproject1\\practicalproject1.tests\\fishvisitservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{709EECC5-830D-40E5-81C1-3F41984C9F12}|PracticalProject1.Tests\\PracticalProject1.Tests.csproj|solutionrelative:practicalproject1.tests\\fishvisitservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{709EECC5-830D-40E5-81C1-3F41984C9F12}|PracticalProject1.Tests\\PracticalProject1.Tests.csproj|c:\\users\\high_\\source\\repos\\practicalproject1\\practicalproject1.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{709EECC5-830D-40E5-81C1-3F41984C9F12}|PracticalProject1.Tests\\PracticalProject1.Tests.csproj|solutionrelative:practicalproject1.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC6D1548-36DE-4B07-B6AF-CAB0B771C89D}|PracticalProject1\\PracticalProject1.csproj|c:\\users\\high_\\source\\repos\\practicalproject1\\practicalproject1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC6D1548-36DE-4B07-B6AF-CAB0B771C89D}|PracticalProject1\\PracticalProject1.csproj|c:\\users\\high_\\source\\cst8002_practicalproject_section030_nikitasakunov\\practicalproject1\\practicalproject1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC6D1548-36DE-4B07-B6AF-CAB0B771C89D}|PracticalProject1\\PracticalProject1.csproj|solutionrelative:practicalproject1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -27,38 +19,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "FishVisitServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1.Tests\\FishVisitServiceTests.cs",
-              "RelativeDocumentMoniker": "PracticalProject1.Tests\\FishVisitServiceTests.cs",
-              "ToolTip": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1.Tests\\FishVisitServiceTests.cs",
-              "RelativeToolTip": "PracticalProject1.Tests\\FishVisitServiceTests.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T02:59:09.815Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MSTestSettings.cs",
-              "DocumentMoniker": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1.Tests\\MSTestSettings.cs",
-              "RelativeDocumentMoniker": "PracticalProject1.Tests\\MSTestSettings.cs",
-              "ToolTip": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1.Tests\\MSTestSettings.cs",
-              "RelativeToolTip": "PracticalProject1.Tests\\MSTestSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T02:58:48.734Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\Program.cs",
               "RelativeDocumentMoniker": "PracticalProject1\\Program.cs",
-              "ToolTip": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\Program.cs",
+              "ToolTip": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\Program.cs",
               "RelativeToolTip": "PracticalProject1\\Program.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACMAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T02:56:49.72Z",
               "EditorCaption": ""

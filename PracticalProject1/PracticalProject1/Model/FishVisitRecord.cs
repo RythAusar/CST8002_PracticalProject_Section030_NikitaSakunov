@@ -1,4 +1,4 @@
-﻿/*
+/*
  * Course: CST8002_030 – Programming Language Research
  * Professor: Stanley Pieda
  * Due Date: February 22, 2026
@@ -18,7 +18,7 @@ namespace PracticalProject1.Model
 {
     /// <summary>
     /// Represents a single fish visit record from the dataset.
-    /// 
+    ///
     /// This class acts as a Data Transfer Object (DTO) that holds
     /// information about a fish survey visit, including visit date,
     /// site identifier, species name, and fish count.
