@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj": {}
+    "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj": {
+    "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj",
+        "projectUniqueName": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj",
         "projectName": "PracticalProject1",
-        "projectPath": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj",
+        "projectPath": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\PracticalProject1.csproj",
         "packagesPath": "C:\\Users\\High_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\High_\\source\\repos\\PracticalProject1\\PracticalProject1\\obj\\",
+        "outputPath": "C:\\Users\\High_\\source\\CST8002_PracticalProject_Section030_NikitaSakunov\\PracticalProject1\\PracticalProject1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
